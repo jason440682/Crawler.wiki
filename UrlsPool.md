@@ -1,15 +1,8 @@
-package com.gdufs.graduate.myturn.utils;
-
-import java.util.Collections;
-import java.util.List;
-import java.util.PriorityQueue;
-import java.util.Queue;
-import java.util.Set;
-import java.util.concurrent.ConcurrentHashMap;
-
-public class UrlsPool {
+//define UrlsPool
+`       
+     public class UrlsPool {
 	
-	private Queue<String> targetUrls = new PriorityQueue();
+        private Queue<String> targetUrls = new PriorityQueue();
 	
 	private Queue<String> helpUrls = new PriorityQueue();
 	
@@ -36,7 +29,5 @@ public class UrlsPool {
 	public String getSeed() {
 		
 		return seed;
-	}
-	
-	
-}
+	}		
+    }`
