@@ -23,8 +23,11 @@ public abstract class Crawler implements Runnable {
 	@Override
 	public void run() {
 	    currUrl = urlsPool.getTragetUrl();
+           
+            //if return 404,500... ?     
 	    page = connector.getPage(currUrl);
-	    List<String> urls = page.getUrls();
+	    
+            List<String> urls = page.getUrls();
 	    urlsPool.add(urls);
 	    process(page);  
 	}
