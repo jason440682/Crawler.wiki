@@ -1,10 +1,9 @@
 //define UrlsPool
-`       
+       
      public class UrlsPool {
 	
-        private Queue<String> targetUrls = new PriorityQueue();
-	
-	private Queue<String> helpUrls = new PriorityQueue();
+        private Queue<UrlBean> targetUrls = new PriorityQueue();  //Breadth-First
+	private Stack 
 	
 	private Set<String> haveVisted = Collections.newSetFromMap(new ConcurrentHashMap<String, Boolean>());
 	
@@ -30,4 +29,4 @@
 		
 		return seed;
 	}		
-    }`
+    }
